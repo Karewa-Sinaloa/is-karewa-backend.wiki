@@ -28,16 +28,16 @@ $accepted_methods = [
     'destroy' => [true, [1,2,3...], '<hash>', '<alias>' ],
 ];
 ```
-* Si no necesitamos realizar alguna de las peticiones la omitimos del array 
+* *Si no necesitamos realizar alguna de las peticiones la omitimos del array*
 
 Al igual que en la seccion `traits` vemos que se utilizan las definiciones *index*, *show*, *update* y *destroy*, esto tiene el fin de poder asociar el tipo de petición con la solicitud que vamos a realizar.
 En el array de arriba el identificador es la peticion que realizaremos, y el valor esta dividido en los siguientes 4 elementos:
 - **auth***: (bolean)(requerido) True: Require autenticación, False: No requiere autenticación
 - **$roles**: (array|null)(opcional) Si no require autenticación o todos los usuarios requiren autenticación dejamos el valor `null` sino pasamos un listado de los roles que tienen acceso a la peticion, los que no son listados no podran acceder a esta.
 - **$hash**:(opcional) (string) Esta se utiliza cuando queremos hacer una peticion tipo webhook del metodo, pasaremos un hash generado anteriormente el que sera validado para permitir o rechazar la peticion
-- **$alias**:(string)(opcional) Este es un alias que le daremos a la funcion dentro de la clase de peticiones de nuestro modulo, se utiliza cuando necesitamos pasar datos adicionales a la peticion que no van dentro de los datos que se pasaron dentro del array o necesitamos realizar un proceso previo antes de realizar la peticion, este alias debe ser el mismo nombre que le pusimos a nuestro metodo en la clase
+- **$alias**: (string)(opcional) Este es un alias que le daremos a la funcion dentro de la clase de peticiones de nuestro modulo, se utiliza cuando necesitamos pasar datos adicionales a la peticion que no van dentro de los datos que se pasaron dentro del array o necesitamos realizar un proceso previo antes de realizar la peticion, este alias debe ser el mismo nombre que le pusimos a nuestro metodo en la clase
 
-###Ejemplo
+### Ejemplo
 
 ```php
 use App\Helpers\ModuleHandler;
