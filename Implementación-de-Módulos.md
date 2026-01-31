@@ -14,7 +14,7 @@ Para implementar de una forma facil el CRUD en nuestros módulos utilizaremos lo
 
 ## Autenticación y métodos
 
-Al iniciar nuestro módulo necesitemos o no autenticación utilizaremos la clase el el metodo siguiente `ModuleHandler::Validate();` y a esta le pasaremos dos variables, `$accepted_methods` y `$class`
+Al iniciar nuestro módulo necesitemos o no autenticación utilizaremos la clase el el metodo siguiente `ModuleHandler::Validate()` y a esta le pasaremos dos variables, `$accepted_methods` y `$class`
 
 **$class**: Es el nombre de la clase que utilizaremos en nuestro módulo para realizar las peticiones
 **$accepted_methods**: Es un array que se ve así
