@@ -56,7 +56,7 @@ $accepted_methods = [
 
 ModuleHandler::Validate($accepted_methods, $class);
 ```
-
+En este punto Ya se ha ejecutado el método de la clase por lo que ya no tendremos que llamarlo
 
 ## Parámetros
 
